@@ -80,7 +80,6 @@ private val DarkColors = darkColorScheme(
 @Composable
 fun Student_Material_DesignTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
@@ -101,6 +100,7 @@ fun Student_Material_DesignTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
+        shapes = Shapes,
         content = content
     )
 }
