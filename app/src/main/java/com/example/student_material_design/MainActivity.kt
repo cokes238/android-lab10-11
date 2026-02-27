@@ -75,24 +75,17 @@ fun StudentIcon(
 fun
         StudentInformation(
     @StringRes studentName: Int,
-    studentAge:
-    Int,
+    studentAge:  Int,
     modifier: Modifier = Modifier
 ) {
     Column(modifier = modifier) {
         Text(
             text = stringResource(studentName),
-            modifier = Modifier.padding(
-                top = dimensionResource
-                    (R.dimen.padding_small)
-            ),
+            modifier = Modifier.padding( top = dimensionResource (R.dimen.padding_small)),
             style = MaterialTheme.typography.displayMedium
         )
         Text(
-            text = stringResource(
-                R.string.years_old,
-                studentAge
-            ),
+            text = stringResource(R.string.years_old, studentAge),
             style = MaterialTheme.typography.bodyLarge
         )
     }
